@@ -1,6 +1,7 @@
 # Predicting the degradation of gas turbines in naval propulsion plants
 
 ### Executive summary (EN)
+
 - Problem: Time-based maintenance causes cost and downtime.
 - Solution: Supervised regression to predict compressor/turbine degradation from 16 sensors.
 - Results: RandomForest reached R² of 0.9758 (compressor) and 0.9647 (turbine) on held-out test data.
@@ -76,6 +77,7 @@ Wichtige Erkenntnisse:
 - Für die **Turbine** hatte `[GT Compressor outlet air pressure (P2) [[bar]]]` den größten Einfluss auf die Verschleißvorhersage.
 
 ### Business Impact
+
 - **Kosteneinsparung**: Reduziert unnötige Wartungen durch präzise Zustandserkennung
 - **Ausfallvermeidung**: Früherkennung kritischer Verschleißzustände verhindert ungeplante Stillstände
 - **Wartungsoptimierung**: Übergang von zeitbasierter zu zustandsbasierter Instandhaltung
@@ -133,8 +135,6 @@ Yunus Ahmet Sari
 
 ## Kontakt
 
-**GitHub:** [@IAmBlindNotDeaf](https://github.com/IAmBlindNotDeaf)  
-**E-Mail:** yunus-sari@hotmail.de  
-**LinkedIn:** [Mein Profil](https://www.linkedin.com/in/yunus-ahmet-sari-0670a7302/)
+**[GitHub](https://github.com/YunusAhmetSari)** | **[LinkedIn](https://www.linkedin.com/in/yunussari/)** | **[E-Mail](mailto:yunusahmet61@gmail.com)**
 
 **⭐ Wenn dir dieses Projekt gefällt, gib gerne einen Star!**
